@@ -1,0 +1,11 @@
+{
+  "lr": 0.005029317835309166,
+  "wd": 5.691012689101771e-05,
+  "dropout": 0.0,
+  "batch": 128,
+  "img_size": 64,
+  "optimizer": "AdamW",
+  "schedule": "cosine",
+  "max_epochs": 25,
+  "patience": 5
+}
