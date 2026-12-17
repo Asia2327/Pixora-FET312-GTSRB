@@ -1,0 +1,5 @@
+step,change,trainable params,best epoch,val macro-F1,val acc
+A0,"2 conv blocks, no BatchNorm, no augmentation",22187,8,0.1607,0.2616
+A1,"+ third conv block (deeper, 128 channels)",98795,8,0.5398,0.6932
+A2,+ BatchNorm after every convolution,99243,10,0.5118,0.7036
+A3 (final),+ training augmentation (= random-search trial 7),99243,8,0.5159,0.6925
