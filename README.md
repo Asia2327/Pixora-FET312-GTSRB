@@ -93,4 +93,5 @@ Not defterleri veriyi `torchvision.datasets.GTSRB(root="data", download=True)` i
 - B sonuç dosyalarının ilk sürümünde `config` alanına yanlışlıkla `"batch_size": 128` yazılmıştı; gerçek değer 16’dır. Not defteri 2’deki “Record correction” hücresi bu alanı düzeltir, metriklere dokunmaz.
 - B1’in veri verimliliği deneyi (%10, %25) zaman yetmediği için yapılamadı; not defteri 2 bu deneyin kodunu içerir.
 
-**Video:** [EKLENECEK: YouTube bağlantısı]
+**Sunum videosu (YouTube):** https://youtu.be/7ZrEQNQ98Bk  
+**Video dosyası:** `AssiaAboShar_23040301135_HalaJnad_23040301005_Pixora_FET312_Presentation.mp4`
