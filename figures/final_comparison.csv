@@ -1,0 +1,4 @@
+model,trainable params,frozen layers,best epoch (mean),train time / seed (min),val macro-F1,test macro-F1,test accuracy,runs
+Majority class,0,—,—,0.0,0.0026,0.0025,0.0570,1
+Logistic regression,132139,—,—,9.0,0.7090,0.7481,0.8130,1
+A. From scratch,99243,none (from scratch),19.7,43.1,0.7061 ± 0.0115,0.7617 ± 0.0161,0.8409 ± 0.0217,3

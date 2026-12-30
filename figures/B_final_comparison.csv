@@ -1,0 +1,4 @@
+model,trainable_params,train_time_mean,train_time_std,best_epoch_mean,val_accuracy_mean,val_accuracy_std,val_macro_f1_mean,val_macro_f1_std,test_accuracy_mean,test_accuracy_std,test_macro_f1_mean,test_macro_f1_std,corruption_accuracy_mean,corruption_accuracy_std,corruption_macro_f1_mean,corruption_macro_f1_std
+B1,55083,521.5374,159.6211,8.6667,0.5462,0.0071,0.4134,0.0072,0.5325,0.0099,0.4509,0.0068,0.3764,0.1314,0.2937,0.1244
+B2,1261163,907.0486,99.3209,22.0,0.6582,0.0053,0.5278,0.0051,0.6617,0.0164,0.5747,0.0246,0.4739,0.1594,0.3853,0.1525
+B3,2278955,1465.3607,100.2627,22.6667,0.7982,0.0165,0.6466,0.0241,0.792,0.0168,0.7038,0.0188,0.5764,0.193,0.478,0.1907
